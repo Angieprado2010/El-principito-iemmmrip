@@ -1,0 +1,332 @@
+/* --- Configuración General --- */
+body {
+  margin: 0;
+  font-family: Arial, Verdana, sans-serif;
+  background-color: #E8F5E9; /* Fondo verde suave */
+  color: #333333;
+  line-height: 1.5;
+}
+
+/* --- Header (Con Logo en la esquina) --- */
+.header {
+  background-color: #2E7D32;
+  color: white;
+  padding: 0.5rem 2rem; /* Menos padding arriba/abajo para ajustar el logo */
+  display: flex; /* Usamos Flexbox para alinear logo y texto */
+  align-items: center; /* Centrar verticalmente */
+  gap: 20px; /* Espacio entre el logo y el texto */
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Estilo específico para el Logo */
+.logo {
+  height: 80px; /* Tamaño controlado del logo */
+  width: auto;  /* Mantiene la proporción */
+  background-color: white; /* Opcional: círculo blanco detrás si el logo es transparente */
+  border-radius: 50%; /* Hace el fondo del logo redondo si tiene fondo */
+  padding: 2px;
+}
+
+.header-content {
+  flex-grow: 1; /* Ocupa el espacio restante */
+  text-align: center; /* Centra el texto dentro de su espacio */
+}
+
+.header h1 {
+  font-size: 32px; /* Título grande */
+  margin: 0 0 10px 0;
+}
+
+.header nav {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.header nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 17px;
+  font-weight: bold;
+  padding: 5px 10px;
+  border-radius: 10px;
+  transition: background 0.3s;
+}
+
+.header nav a:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* --- Hero --- */
+.hero {
+  text-align: center;
+  padding: 3rem 1rem;
+  background-color: #ffffff;
+  border-bottom: 4px solid #A5D6A7;
+}
+
+.hero h2 {
+  font-size: 28px;
+  color: #1B5E20;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 16px;
+  color: #555;
+  max-width: 600px;
+  margin: 0 auto 20px auto;
+}
+
+.hero button {
+  background-color: #FF7043;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 25px;
+  font-size: 16px;
+  font-family: Arial, Verdana, sans-serif;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+.hero button:hover {
+  transform: scale(1.05);
+  background-color: #F4511E;
+}
+
+/* --- Cards (Tarjetas) --- */
+.cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  padding: 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.card {
+  background-color: #FFFFFF;
+  border-radius: 15px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+  border: 2px solid #C8E6C9;
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: #81C784;
+}
+
+.card .icon {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.card h3 {
+  font-size: 26px;
+  color: #2E7D32;
+  margin: 10px 0;
+}
+
+.card p {
+  font-size: 15px;
+  color: #444;
+}
+
+/* --- Footer --- */
+.footer {
+  background-color: #1B5E20;
+  color: white;
+  text-align: center;
+  padding: 1.5rem;
+  margin-top: 2rem;
+}
+
+.footer p {
+  font-size: 15px;
+  margin: 0;
+}
+
+/* --- Adaptabilidad Móvil --- */
+@media (max-width: 600px) {
+  .header {
+    flex-direction: column; /* En celulares, poner uno debajo del otro */
+    text-align: center;
+  }
+  
+  .logo {
+    margin-bottom: 10px; /* Separar el logo del título en móvil */
+    height: 60px; /* Logo un poco más pequeño en móvil */
+  }
+
+  .header-content {
+    width: 100%;
+  }
+}/* --- Introducción Aprendizaje Preescolar --- */
+.intro-aprendizaje {
+  background-color: #F1F8E9;
+  padding: 2.5rem 1.5rem;
+  text-align: center;
+  border-bottom: 4px solid #C5E1A5;
+}
+
+.intro-aprendizaje h2 {
+  color: #2E7D32;
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.intro-aprendizaje p {
+  max-width: 800px;
+  margin: 0 auto 15px auto;
+  font-size: 16px;
+  color: #444;
+  line-height: 1.6;
+}
+@media (min-width: 768px) {
+  .cards {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  /* --- Sección PDF --- */
+.pdf-section {
+  background-color: #ffffff;
+  padding: 2.5rem 1rem;
+  text-align: center;
+  border-bottom: 4px solid #A5D6A7;
+}
+
+.pdf-section h2 {
+  color: #1B5E20;
+  font-size: 26px;
+  margin-bottom: 20px;
+}
+
+.pdf-container {
+  max-width: 900px;
+  margin: 0 auto;
+  height: 600px;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+.pdf-container iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+.subtitulo {
+  font-size: 16px;
+  opacity: 0.9;
+  margin-top: 5px;
+  font-style: italic;
+}
+/* --- Animaciones de Entrada --- */
+@keyframes subirDesvanecer {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes desvanecer {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Aplicación de animaciones */
+.anim-titulo {
+  animation: subirDesvanecer 1.2s ease-out forwards;
+}
+
+.anim-seccion {
+  opacity: 0;
+  animation: subirDesvanecer 1s ease-out forwards;
+  animation-delay: 0.4s;
+}
+
+.anim-lento {
+  opacity: 0;
+  animation: desvanecer 1.5s ease-out forwards;
+  animation-delay: 0.6s;
+}
+.pdf-container,
+.video-container {
+  transition: transform 0.3s ease;
+}
+
+.pdf-container:hover,
+.video-container:hover {
+  transform: scale(1.02);
+}
+.video-container {
+  position: relative;
+  max-width: 800px;
+  margin: 0 auto;
+  padding-bottom: 56.25%;
+  height: 0;
+}
+
+.video-container iframe {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+}
+/* --- Botón Video Pro --- */
+.btn-video {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 14px 28px;
+  background: linear-gradient(135deg, #FF7043, #F4511E);
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 30px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+  letter-spacing: 0.5px;
+}
+
+/* Hover */
+.btn-video:hover {
+  transform: translateY(-3px) scale(1.05);
+  background: linear-gradient(135deg, #F4511E, #D84315);
+  box-shadow: 0 10px 18px rgba(0,0,0,0.25);
+}
+
+/* Click */
+.btn-video:active {
+  transform: scale(0.97);
+}
+
+/* Animación suave al aparecer */
+.btn-video {
+  animation: aparecer 1.5s ease;
+}
+
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+}
